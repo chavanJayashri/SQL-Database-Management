@@ -64,4 +64,4 @@ The goal is to practise writing SQL queries and understand how relational tables
 
 ## Author
 
-Add your name here.
+Jayashri Chavan.
